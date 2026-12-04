@@ -1,0 +1,993 @@
+.labloan-aja-landing {
+  display: flex;
+  flex-direction: column;
+  min-height: 1117px;
+  align-items: flex-start;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.labloan-aja-landing .navigasi-utama {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 17px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+}
+
+.labloan-aja-landing .identitas-labloan {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .simbol-sewakampus {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 8px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #f8bed7;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .labloan-aja {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #14182d;
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.labloan-aja-landing .aksi-navigasi {
+  gap: 24px;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .div {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #52576a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .div-2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #823654;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .teks-tombol {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: 24px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .arah {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 24px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .pembuka-promosi {
+  display: flex;
+  align-items: center;
+  gap: 74px;
+  padding: 64px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .pengantar-labloan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.labloan-aja-landing .label-kategori {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 8px 15px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #fdf0f6;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .kategori {
+  color: #823654;
+  font-size: 14px;
+  letter-spacing: 0.98px;
+  line-height: 20px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .judul-promosi {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0px 0px 6px;
+  width: 100%;
+  flex: 0 0 auto;
+  position: relative;
+  align-self: stretch;
+}
+
+.labloan-aja-landing .baris-pembuka {
+  margin-top: -1px;
+  color: #14182d;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  font-size: 81px;
+  letter-spacing: -4.05px;
+  line-height: 88px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .baris-penekanan {
+  color: #823654;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  font-size: 81px;
+  letter-spacing: -4.05px;
+  line-height: 88px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .isi-promosi {
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #52576a;
+  font-size: 24px;
+  line-height: 36px;
+  position: relative;
+  letter-spacing: 0;
+}
+
+.labloan-aja-landing .aksi-utama {
+  gap: 12px;
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .teks-tombol-2 {
+  margin-top: -1px;
+  color: #ffffff;
+  line-height: 24px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .arah-2 {
+  margin-top: -1px;
+  color: #ffffff;
+  font-size: 19px;
+  line-height: 24px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .lihat-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dee7ef;
+}
+
+.labloan-aja-landing .teks-tombol-3 {
+  color: #14182d;
+  line-height: 24px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .arah-3 {
+  color: #14182d;
+  font-size: 19px;
+  line-height: 24px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .sorotan-alat {
+  position: relative;
+  width: 680px;
+  height: 550px;
+  background-color: #eaf3f9;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .lingkar-pandu-luar {
+  top: -35px;
+  left: 34px;
+  width: 618px;
+  height: 618px;
+  border-radius: 309px;
+  position: absolute;
+  border: 1px solid;
+  border-color: #d0e2ee;
+}
+
+.labloan-aja-landing .lingkar-pandu-tengah {
+  top: 18px;
+  left: 87px;
+  width: 512px;
+  height: 512px;
+  border-radius: 256px;
+  position: absolute;
+  border: 1px solid;
+  border-color: #d0e2ee;
+}
+
+.labloan-aja-landing .lingkar-pandu-dalam {
+  top: 69px;
+  left: 138px;
+  width: 410px;
+  height: 410px;
+  border-radius: 205px;
+  position: absolute;
+  border: 1px solid;
+  border-color: #d0e2ee;
+}
+
+.labloan-aja-landing .latar-sorotan {
+  position: absolute;
+  top: 96px;
+  left: 183px;
+  width: 320px;
+  height: 320px;
+  background-color: #dfecf4;
+  border-radius: 160px;
+}
+
+.labloan-aja-landing .foto-produk {
+  position: absolute;
+  top: 41px;
+  left: 193px;
+  width: 295px;
+  height: 444px;
+}
+
+.labloan-aja-landing .label-produk {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 7px 13px;
+  position: absolute;
+  top: 26px;
+  left: 27px;
+  background-color: #ffffff;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .kategori-produk {
+  color: #823654;
+  font-size: 13px;
+  letter-spacing: 0.52px;
+  line-height: 19px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .nama-alat-unggulan {
+  display: inline-flex;
+  align-items: center;
+  gap: 19px;
+  padding: 13px 17px;
+  position: absolute;
+  top: 454px;
+  left: 25px;
+  background-color: #ffffff;
+  border-radius: 17px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dee7ef;
+}
+
+.labloan-aja-landing .kode-model {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 8px 12px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #fdf0f6;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .kode {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .identitas-alat {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .nama-alat {
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 23px;
+  white-space: nowrap;
+  position: relative;
+  color: #14182d;
+}
+
+.labloan-aja-landing .jenis-alat {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #52576a;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 19px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .ringkasan-manfaat {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px 88px;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #fdf0f6;
+  position: relative;
+  align-self: stretch;
+}
+
+.labloan-aja-landing .div-3 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 18px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.labloan-aja-landing .nomor-manfaat {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 7px 10px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .nomor {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .judul-dan-ringkasan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.labloan-aja-landing .judul {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #14182d;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .ringkasan {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #52576a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.labloan-aja-landing .cara-sewa {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 33px;
+  padding: 70px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .div-4 {
+  gap: 11px;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.labloan-aja-landing .kategori-2 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 15px;
+  letter-spacing: 0.9px;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .judul-bagian {
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #14182d;
+  font-size: 48px;
+  letter-spacing: -1.92px;
+  line-height: 55px;
+  position: relative;
+  align-self: stretch;
+}
+
+.labloan-aja-landing .p {
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #52576a;
+  font-size: 21px;
+  letter-spacing: 0;
+  line-height: 32px;
+  position: relative;
+  align-self: stretch;
+}
+
+.labloan-aja-landing .tiga-langkah {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .div-5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 26px 25px;
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  flex-grow: 1;
+  background-color: #ffffff;
+  border-radius: 23px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dee7ef;
+}
+
+.labloan-aja-landing .nomor-langkah {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 23px;
+  letter-spacing: 0;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .nama-langkah {
+  align-self: stretch;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 26px;
+  letter-spacing: -0.52px;
+  line-height: 34px;
+  position: relative;
+  color: #14182d;
+}
+
+.labloan-aja-landing .penjelasan-langkah {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #52576a;
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 30px;
+}
+
+.labloan-aja-landing .pratinjau-checkout {
+  display: flex;
+  align-items: center;
+  gap: 62px;
+  padding: 68px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #f1f6fa;
+}
+
+.labloan-aja-landing .pengantar-pratinjau {
+  gap: 24px;
+  flex: 1;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.labloan-aja-landing .div-6 {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .penanda {
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .isi {
+  position: relative;
+  flex: 1;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #14182d;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 26px;
+}
+
+.labloan-aja-landing .buka-pratinjau {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #823654;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .teks-tombol-4 {
+  margin-top: -1px;
+  color: #ffffff;
+  line-height: 25px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .arah-4 {
+  margin-top: -1px;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 25px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .tampilan-checkout {
+  display: flex;
+  flex-direction: column;
+  width: 875px;
+  align-items: flex-start;
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid;
+  border-color: #dee7ef;
+}
+
+.labloan-aja-landing .judul-pratinjau {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 18px;
+  width: 100%;
+  flex: 0 0 auto;
+  position: relative;
+  align-self: stretch;
+}
+
+.labloan-aja-landing .jenis-tampilan {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 4px 9px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #fdf0f6;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .label-demo {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #823654;
+  font-size: 11px;
+  letter-spacing: 0.44px;
+  line-height: 15px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .nama-tampilan {
+  width: fit-content;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 20px;
+  white-space: nowrap;
+  position: relative;
+  color: #14182d;
+}
+
+.labloan-aja-landing .pemisah {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1px;
+  background-color: #dee7ef;
+}
+
+.labloan-aja-landing .tangkapan-halaman {
+  position: relative;
+  width: 874px;
+  height: 565.6px;
+}
+
+.labloan-aja-landing .pertanyaan-umum {
+  display: flex;
+  align-items: flex-start;
+  gap: 85px;
+  padding: 74px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .pengantar-FAQ {
+  width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.labloan-aja-landing .daftar-pertanyaan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.labloan-aja-landing .div-7 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .pertanyaan {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #14182d;
+  font-size: 23px;
+  letter-spacing: -0.23px;
+  line-height: 31px;
+}
+
+.labloan-aja-landing .jawaban {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #52576a;
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 29px;
+}
+
+.labloan-aja-landing .ajakan-mencoba {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.labloan-aja-landing .ajakan-mencoba-2 {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 35px 44px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #1a2036;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .pesan-penutup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.labloan-aja-landing .kategori-3 {
+  color: #f8bed7;
+  font-size: 14px;
+  letter-spacing: 0.84px;
+  line-height: 21px;
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .judul-ajakan {
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 42px;
+  letter-spacing: -1.26px;
+  line-height: 51px;
+  position: relative;
+  align-self: stretch;
+}
+
+.labloan-aja-landing .konteks-demo {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #e0e4f2;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 30px;
+}
+
+.labloan-aja-landing .coba-prototipe {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #f8bed7;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.labloan-aja-landing .teks-tombol-5 {
+  margin-top: -1px;
+  color: #823654;
+  line-height: 25px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .arah-5 {
+  margin-top: -1px;
+  color: #823654;
+  font-size: 20px;
+  line-height: 25px;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .penutup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 29px 88px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
