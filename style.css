@@ -1,21 +1,21 @@
 .labloan-aja-landing {
+  background-color: #ffffff;
+  overflow-y: scroll;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 3278px;
   display: flex;
   flex-direction: column;
-  min-height: 1117px;
-  align-items: flex-start;
-  position: relative;
-  background-color: #ffffff;
 }
 
 .labloan-aja-landing .navigasi-utama {
   display: flex;
+  width: 1440px;
+  height: 88px;
+  position: relative;
   align-items: center;
   justify-content: space-between;
   padding: 17px 88px;
-  position: relative;
-  align-self: stretch;
-  width: 100%;
-  flex: 0 0 auto;
   background-color: #ffffff;
 }
 
@@ -70,7 +70,7 @@
   flex: 0 0 auto;
 }
 
-.labloan-aja-landing .div {
+.labloan-aja-landing .jenis-situs {
   position: relative;
   width: fit-content;
   font-family: "Inter-Medium", Helvetica;
@@ -82,7 +82,7 @@
   white-space: nowrap;
 }
 
-.labloan-aja-landing .div-2 {
+.labloan-aja-landing .div {
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -95,16 +95,16 @@
 }
 
 .labloan-aja-landing .teks-tombol {
-  position: relative;
-  width: fit-content;
   margin-top: -1px;
-  font-family: "Inter-Bold", Helvetica;
-  font-weight: 700;
   color: #ffffff;
-  font-size: 17px;
-  letter-spacing: 0;
   line-height: 24px;
   text-decoration: underline;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0;
   white-space: nowrap;
 }
 
@@ -123,24 +123,21 @@
 }
 
 .labloan-aja-landing .pembuka-promosi {
+  width: 1440px;
+  height: 678px;
   display: flex;
-  align-items: center;
-  gap: 74px;
-  padding: 64px 88px;
-  position: relative;
-  align-self: stretch;
-  width: 100%;
-  flex: 0 0 auto;
 }
 
 .labloan-aja-landing .pengantar-labloan {
   display: flex;
+  margin-top: 92.5px;
+  width: 639px;
+  height: 493px;
+  position: relative;
+  margin-left: 88px;
   flex-direction: column;
   align-items: flex-start;
   gap: 25px;
-  position: relative;
-  flex: 1;
-  flex-grow: 1;
 }
 
 .labloan-aja-landing .label-kategori {
@@ -286,9 +283,10 @@
 }
 
 .labloan-aja-landing .sorotan-alat {
-  position: relative;
+  margin-top: 64px;
   width: 680px;
   height: 550px;
+  position: relative;
   background-color: #eaf3f9;
   border-radius: 32px;
   overflow: hidden;
@@ -445,17 +443,18 @@
 
 .labloan-aja-landing .ringkasan-manfaat {
   display: flex;
+  width: 1440px;
+  height: 141px;
+  position: relative;
   align-items: flex-start;
   gap: 18px;
   padding: 25px 88px;
-  width: 100%;
-  flex: 0 0 auto;
   background-color: #fdf0f6;
-  position: relative;
-  align-self: stretch;
+  border-radius: 40px;
+  overflow: hidden;
 }
 
-.labloan-aja-landing .div-3 {
+.labloan-aja-landing .div-2 {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -525,17 +524,16 @@
 
 .labloan-aja-landing .cara-sewa {
   display: flex;
+  width: 1440px;
+  height: 539px;
+  position: relative;
   flex-direction: column;
   align-items: flex-start;
   gap: 33px;
   padding: 70px 88px;
-  position: relative;
-  align-self: stretch;
-  width: 100%;
-  flex: 0 0 auto;
 }
 
-.labloan-aja-landing .div-4 {
+.labloan-aja-landing .div-3 {
   gap: 11px;
   align-self: stretch;
   width: 100%;
@@ -571,14 +569,14 @@
 }
 
 .labloan-aja-landing .p {
+  position: relative;
+  align-self: stretch;
   font-family: "Inter-Regular", Helvetica;
   font-weight: 400;
   color: #52576a;
   font-size: 21px;
   letter-spacing: 0;
   line-height: 32px;
-  position: relative;
-  align-self: stretch;
 }
 
 .labloan-aja-landing .tiga-langkah {
@@ -589,9 +587,10 @@
   align-self: stretch;
   width: 100%;
   flex: 0 0 auto;
+  overflow: hidden;
 }
 
-.labloan-aja-landing .div-5 {
+.labloan-aja-landing .div-4 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -644,13 +643,12 @@
 
 .labloan-aja-landing .pratinjau-checkout {
   display: flex;
+  width: 1440px;
+  height: 749.6px;
+  position: relative;
   align-items: center;
   gap: 62px;
   padding: 68px 88px;
-  position: relative;
-  align-self: stretch;
-  width: 100%;
-  flex: 0 0 auto;
   background-color: #f1f6fa;
 }
 
@@ -664,7 +662,7 @@
   position: relative;
 }
 
-.labloan-aja-landing .div-6 {
+.labloan-aja-landing .div-5 {
   display: flex;
   align-items: center;
   gap: 11px;
@@ -806,19 +804,20 @@
 
 .labloan-aja-landing .tangkapan-halaman {
   position: relative;
-  width: 874px;
+  width: 875px;
   height: 565.6px;
+  margin-right: -1px;
 }
 
 .labloan-aja-landing .pertanyaan-umum {
   display: flex;
+  width: 1440px;
+  height: 481px;
+  position: relative;
+  margin-top: 0;
   align-items: flex-start;
   gap: 85px;
   padding: 74px 88px;
-  position: relative;
-  align-self: stretch;
-  width: 100%;
-  flex: 0 0 auto;
 }
 
 .labloan-aja-landing .pengantar-FAQ {
@@ -837,9 +836,10 @@
   position: relative;
   flex: 1;
   flex-grow: 1;
+  margin-bottom: -58px;
 }
 
-.labloan-aja-landing .div-7 {
+.labloan-aja-landing .div-6 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -875,27 +875,26 @@
 
 .labloan-aja-landing .ajakan-mencoba {
   display: flex;
+  width: 1440px;
+  height: 238px;
+  position: relative;
   flex-direction: column;
   align-items: flex-start;
   padding: 24px 88px;
-  position: relative;
-  align-self: stretch;
-  width: 100%;
-  flex: 0 0 auto;
 }
 
 .labloan-aja-landing .ajakan-mencoba-2 {
-  display: flex;
   align-items: center;
   gap: 36px;
   padding: 35px 44px;
-  position: relative;
   align-self: stretch;
   width: 100%;
   flex: 0 0 auto;
   background-color: #1a2036;
   border-radius: 28px;
   overflow: hidden;
+  display: flex;
+  position: relative;
 }
 
 .labloan-aja-landing .pesan-penutup {
@@ -956,15 +955,16 @@
 }
 
 .labloan-aja-landing .teks-tombol-5 {
-  margin-top: -1px;
-  color: #823654;
-  line-height: 25px;
   position: relative;
   width: fit-content;
+  margin-top: -1px;
   font-family: "Inter-Bold", Helvetica;
   font-weight: 700;
+  color: #823654;
   font-size: 17px;
   letter-spacing: 0;
+  line-height: 25px;
+  text-decoration: underline;
   white-space: nowrap;
 }
 
@@ -981,13 +981,65 @@
   white-space: nowrap;
 }
 
-.labloan-aja-landing .penutup {
+.labloan-aja-landing .ajakan-mencoba-wrapper {
+  width: 1440px;
+  height: 268px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px 88px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 29px 88px;
   position: relative;
-  align-self: stretch;
+}
+
+.labloan-aja-landing .arah-6 {
+  margin-top: -1px;
+  color: #823654;
+  font-size: 20px;
+  line-height: 25px;
+  text-decoration: underline;
+  position: relative;
+  width: fit-content;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing .penutup {
   width: 100%;
-  flex: 0 0 auto;
+  height: 95px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 88px;
+  gap: 20px;
+}
+
+.labloan-aja-landing .identitas-labloan-2 {
+  display: inline-flex;
+  margin-top: 29px;
+  width: 179px;
+  height: 37px;
+  position: relative;
+  margin-left: 15px;
+  align-items: center;
+  gap: 10px;
+}
+
+.labloan-aja-landing .keterangan-penutup {
+  margin-top: 29px;
+  width: 348px;
+  height: 24px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #52576a;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.labloan-aja-landing::-webkit-scrollbar {
+  width: 0;
+  display: none;
 }
